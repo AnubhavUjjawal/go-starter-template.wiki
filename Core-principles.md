@@ -7,6 +7,8 @@ The main inspiration to create such a starter template is to ensure the followin
 - Example of interacting with Storage (database as well as object).
 - Proper README.
 - Proper example of using timeouts, rate-limiting, and retries.
+- Structured logging.
+- [12 Factor Apps](https://12factor.net/) status.
 - Deployment files (Building Dockerfile, deploying to prod file as well). You need not go to your cloud provider UI to deploy your service.
 - Scripts to get all related links (Cloud provider dashboard link for the service, logs dashboard link, metrics dashboard link)
 - Git hooks for testing code staged for commit (formatting, testing). This hook can have scripts to disallow some anti-patterns such as not adding telemetry or not writing documentation for your methods if required.
