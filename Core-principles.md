@@ -1,5 +1,3 @@
-Welcome to the go-starter-template wiki! This project is in WIP.
-
 The main inspiration to create such a starter template is to ensure the following is already baked in when starting off:
 - Code coverage of more than 90% with unit tests.
 - GRPC allowed for sync communication between microservices.
